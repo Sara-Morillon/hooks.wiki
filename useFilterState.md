@@ -60,4 +60,4 @@ useFilterState<T, F extends IFilter<T> = T>(initialFilters?: Partial<F>) : IFilt
 `IFilterState<T, F>` - an object containing:
 
 - `state: IState<T, F>` - the filter state
-- `filter: <K extends keyof T>(column: K, value: F[K]) => void` - a function to apply a filter to a field
+- `filter: <K extends keyof T>(field: K, value: F[K]) => void` - a function to apply a filter to a field
