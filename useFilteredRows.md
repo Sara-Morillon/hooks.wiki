@@ -48,9 +48,9 @@ useFilteredRows<T, F extends IFilter<T> = T>(data: T[], filters?: Partial<F>, fi
 
 ### Arguments
 
-`data: T[]` - the data that the state will by applied to.
+`data: T[]` - the data that the filters will by applied to.
 
-`filters?: Partial<F>` - the filters to apply to the data..
+`filters?: Partial<F>` - the filters to apply to the data.
 
 `filterFunctions: IFilterFunctions<T, F>` - the functions to use to filter the data.
 
