@@ -7,7 +7,7 @@ Welcome to the document of `hooks`.
 - [usePagination](https://github.com/saramorillon/hooks/wiki/usePagination)
 - [useForm](https://github.com/saramorillon/hooks/wiki/useForm)
 - [useCopy](https://github.com/saramorillon/hooks/wiki/useCopy)
-- [useDrag/useDrop](https://github.com/saramorillon/hooks/wiki/useDrag-useDrop)
+- [useDrag/useDrop](https://github.com/saramorillon/hooks/wiki/useDrag-and-useDrop)
 - [useDialog](https://github.com/saramorillon/hooks/wiki/useDialog)
 - [useDebounce](https://github.com/saramorillon/hooks/wiki/useDebounce)
 - [useTableState](https://github.com/saramorillon/hooks/wiki/useTableState)
