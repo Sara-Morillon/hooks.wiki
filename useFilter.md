@@ -69,4 +69,4 @@ useFilter<T, F extends IFilter<T> = T>(data: T[], initialFilter?: Partial<F>, fi
 
 - `rows: T[]` - the filtered, sorted and paginated rows.
 - `state: Partial<F>` - the filter state
-- `filter: <K extends keyof T>(column: K, value: F[K]) => void` - a function to apply a filter to a field
+- `filter: <K extends keyof T>(field: K, value: F[K]) => void` - a function to apply a filter to a field
