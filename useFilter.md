@@ -52,7 +52,7 @@ function MyComponent() {
 ## API
 
 ```typescript
-useFilter<T, F extends IFilter<T> = T>(data: T[], initialFilter?: Partial<F>, filterFunctions?: IFilterFunctions<T, F>): ITable<T, F>
+useFilter<T, F extends IFilter<T> = T>(data: T[], initialFilter?: Partial<F>, filterFunctions?: IFilterFunctions<T, F>): IFiltered<T, F>
 ```
 
 ### Arguments
