@@ -52,33 +52,21 @@ function MyComponent() {
 ## API
 
 ```typescript
-useFilter<T, F extends IFilter<T> = T>(data: T[], initialState?: IInitialState<T, F>, options?: ITableOptions<T, F>): ITable<T, F>
+useFilter<T, F extends IFilter<T> = T>(data: T[], initialFilter?: Partial<F>, filterFunctions?: IFilterFunctions<T, F>): ITable<T, F>
 ```
 
 ### Arguments
 
 `data: T[]` - the data that the state will by applied to.
 
-`initialState?: IInitialState<T, F>` - the initial state of the table.
+`initialFilter?: Partial<F>` - the initial filters, default to an empty object.
 
-`options?: ITableOptions<T, F>` - an object containing:
-
-- `filterFunctions: IFilterFunctions<T, F>` - functions to use to filter the data.
+`filterFunctions: IFilterFunctions<T, F>` - functions to use to filter the data.
 
 ### Returns
 
-`ITable<T, F>` - an object containing:
+`IFiltered<T, F>` - an object containing:
 
 - `rows: T[]` - the filtered, sorted and paginated rows.
-- `total: number` - the total number of rows available (total of filtered rows).
-- `state: IState<T, F>` - an object containing:
-
-  - `filter: Partial<F>` - the filter state
-  - `sort: ISort<T>[]` - the sort state, as an ordered list
-  - `sortDir: { [key in keyof T]?: 'asc' | 'desc' }` - the sort state, as an unordered object
-  - `pagination: IPaginate` - the page size and index
-
+- `state: Partial<F>` - the filter state
 - `filter: <K extends keyof T>(column: K, value: F[K]) => void` - a function to apply a filter to a field
-- `sort: (column: keyof T, dir?: 'asc' | 'desc') => void` - a function to apply a sort to a field
-- `goTo: (index: number) => void` - a function to change page index
-- `setLimit: (limit: number) => void` - a function to change page size
