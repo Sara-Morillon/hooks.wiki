@@ -1,5 +1,3 @@
-# useTheme
-
 `useTheme` returns 'dark' or 'light' according to prefers-color-scheme media query.
 
 It also changes document root color-scheme accordingly.
