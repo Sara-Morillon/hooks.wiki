@@ -1,4 +1,4 @@
-Welcome to the document of `hooks`.
+Welcome to the `hooks` Wiki!
 
 ## Table of contents
 
